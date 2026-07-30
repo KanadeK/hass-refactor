@@ -8,18 +8,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const packageJson = JSON.parse(await readFile(path.join(root, "package.json"), "utf8"));
 const steps = [
   ["lint", ["scripts/lint.mjs"]],
-  [
-    "tests",
-    [
-      "--test",
-      "--experimental-test-coverage",
-      "--test-coverage-include=src/**/*.js",
-      "--test-coverage-exclude=src/cli.js",
-      "--test-coverage-lines=90",
-      "--test-coverage-functions=85",
-      "--test-coverage-branches=80"
-    ]
-  ],
+  ["tests", ["scripts/test-with-coverage.mjs"]],
   ["demo", ["scripts/verify-demo.mjs"]],
   ["security", ["scripts/security-scan.mjs"]],
   ["package-determinism", ["scripts/determinism-check.mjs"]],

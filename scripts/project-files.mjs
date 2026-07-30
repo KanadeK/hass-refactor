@@ -4,6 +4,7 @@ import { readdir } from "node:fs/promises";
 const SKIP = new Set([
   ".git",
   ".hass-refactor",
+  ".npm-cache",
   ".tmp",
   "coverage",
   "node_modules",

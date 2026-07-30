@@ -26,7 +26,7 @@
   ],
   "scripts": {
     "lint": "node scripts/lint.mjs",
-    "test": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-coverage-exclude=src/cli.js --test-coverage-lines=90 --test-coverage-functions=85 --test-coverage-branches=80",
+    "test": "node scripts/test-with-coverage.mjs",
     "test:unit": "node --test",
     "demo": "node bin/hass-refactor.js demo",
     "demo:verify": "node scripts/verify-demo.mjs",
