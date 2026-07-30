@@ -1,0 +1,25 @@
+[
+  {
+    "id": "tab-lounge",
+    "type": "tab",
+    "label": "Lounge"
+  },
+  {
+    "id": "state-lamp",
+    "type": "server-state-changed",
+    "z": "tab-lounge",
+    "name": "Lounge lamp changed",
+    "entities": {
+      "entity": [
+        "light.lounge_lamp"
+      ]
+    }
+  },
+  {
+    "id": "read-temp",
+    "type": "api-current-state",
+    "z": "tab-lounge",
+    "name": "Read lounge temperature",
+    "entity_id": "sensor.lounge_temperature"
+  }
+]

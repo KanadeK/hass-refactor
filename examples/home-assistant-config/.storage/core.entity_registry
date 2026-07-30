@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "minor_version": 13,
+  "key": "core.entity_registry",
+  "data": {
+    "entities": [
+      {
+        "entity_id": "light.lounge_lamp",
+        "unique_id": "fixture-light-01",
+        "platform": "demo"
+      },
+      {
+        "entity_id": "sensor.lounge_temperature",
+        "unique_id": "fixture-temperature-01",
+        "platform": "demo"
+      }
+    ]
+  }
+}

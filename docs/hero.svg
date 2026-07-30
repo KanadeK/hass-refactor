@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">hass-refactor</title>
+  <desc id="desc">A Home Assistant entity migration plan connecting old references to verified new references.</desc>
+  <rect width="1280" height="640" fill="#f4efe2"/>
+  <path d="M0 82h1280M0 558h1280" stroke="#12251d" stroke-width="2" opacity=".18"/>
+  <g fill="none" stroke="#0b6b50" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M155 342h246c54 0 82-32 82-78v-34"/>
+    <path d="M155 342h246c54 0 82 32 82 78v34"/>
+    <path d="M483 230h182"/>
+    <path d="M483 454h182"/>
+  </g>
+  <g fill="#fffdf8" stroke="#12251d" stroke-width="4">
+    <rect x="78" y="290" width="292" height="104" rx="20"/>
+    <rect x="665" y="178" width="420" height="104" rx="20"/>
+    <rect x="665" y="402" width="420" height="104" rx="20"/>
+  </g>
+  <g fill="#12251d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="111" y="352" font-size="29">light.old_name</text>
+    <text x="703" y="241" font-size="29">light.new_name</text>
+    <text x="703" y="465" font-size="29">receipt.sha256</text>
+  </g>
+  <circle cx="1144" cy="342" r="58" fill="#0b6b50"/>
+  <path d="m1116 342 19 20 39-46" fill="none" stroke="#fffdf8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="112" fill="#12251d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="62" font-weight="800" letter-spacing="-3">hass-refactor</text>
+  <text x="80" y="157" fill="#50655c" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">Know what breaks before an entity rename.</text>
+  <text x="80" y="579" fill="#50655c" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20">offline · copy-only · hash-guarded · reversible</text>
+</svg>

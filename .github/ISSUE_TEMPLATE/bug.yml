@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a reproducible scan, plan, apply, verify, or rollback defect.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sanitize every path, entity ID, hostname, and value. Never attach a real backup, token, secrets.yaml, or private .storage file.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: command
+    attributes:
+      label: Command
+      options:
+        - scan
+        - plan
+        - apply
+        - verify
+        - rollback
+        - demo/release gate
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Minimal sanitized fixture
+      description: Include only the smallest synthetic YAML/JSON/text needed to reproduce.
+      render: yaml
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Exact command and output
+      render: shell
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I removed all real secrets, tokens, hostnames, and private entity names.
+          required: true

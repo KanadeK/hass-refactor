@@ -1,0 +1,9 @@
+title: Home
+views:
+  - title: Lounge
+    cards:
+      - type: entities
+        title: Lounge status
+        entities:
+          - light.lounge_lamp
+          - sensor.lounge_temperature

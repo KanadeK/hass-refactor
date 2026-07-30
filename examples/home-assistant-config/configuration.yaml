@@ -1,0 +1,17 @@
+# Sanitized Home Assistant fixture for hass-refactor.
+default_config:
+
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
+
+group:
+  lounge:
+    name: Lounge
+    entities:
+      - light.lounge_lamp
+      - sensor.lounge_temperature
+
+lovelace:
+  mode: yaml
+  resources: []

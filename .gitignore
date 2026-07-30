@@ -1,0 +1,9 @@
+node_modules/
+release/
+coverage/
+.hass-refactor/
+.tmp/
+.npm-cache/
+*.log
+.DS_Store
+Thumbs.db

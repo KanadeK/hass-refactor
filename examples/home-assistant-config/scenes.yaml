@@ -1,0 +1,6 @@
+- id: quiet_evening
+  name: Quiet evening
+  entities:
+    light.lounge_lamp:
+      state: "on"
+      brightness: 120

@@ -1,0 +1,5 @@
+{% if is_state('light.lounge_lamp', 'on') %}
+The lounge is {{ states('sensor.lounge_temperature') }} °C and the lamp is on.
+{% else %}
+The lounge lamp is off.
+{% endif %}

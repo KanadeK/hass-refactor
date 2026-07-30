@@ -1,0 +1,7 @@
+esphome:
+  name: lounge-display
+
+sensor:
+  - platform: homeassistant
+    id: lounge_temperature
+    entity_id: sensor.lounge_temperature

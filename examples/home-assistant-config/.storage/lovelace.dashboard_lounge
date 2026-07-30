@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_lounge",
+  "data": {
+    "config": {
+      "title": "Storage-mode lounge",
+      "views": [
+        {
+          "cards": [
+            {
+              "type": "light",
+              "entity": "light.lounge_lamp"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

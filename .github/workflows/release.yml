@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Verify tag matches package version
+        run: node scripts/verify-tag.mjs "$GITHUB_REF_NAME"
+      - run: npm run release:check
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh release create "$GITHUB_REF_NAME"
+          release/*.tgz
+          release/checksums.txt
+          release/manifest.json
+          release/release-gate.json
+          --title "hass-refactor $GITHUB_REF_NAME"
+          --notes-file RELEASE_NOTES.md
+          --verify-tag

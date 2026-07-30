@@ -1,0 +1,4 @@
+{
+  "light.lounge_lamp": "light.reading_lamp",
+  "sensor.lounge_temperature": "sensor.living_room_temperature"
+}

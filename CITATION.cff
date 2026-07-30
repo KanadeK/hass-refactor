@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If hass-refactor supports your work, cite this software."
+title: "hass-refactor"
+type: software
+authors:
+  - family-names: "KanadeK"
+repository-code: "https://github.com/KanadeK/hass-refactor"
+url: "https://github.com/KanadeK/hass-refactor"
+license: MIT
+version: 0.1.0
+date-released: 2026-07-30

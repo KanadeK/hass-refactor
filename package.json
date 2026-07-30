@@ -1,0 +1,58 @@
+{
+  "name": "hass-refactor",
+  "version": "0.1.0",
+  "description": "Offline, transactional entity-reference refactors for Home Assistant configuration exports.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "hass-refactor": "./bin/hass-refactor.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "docs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "RELEASE_NOTES.md"
+  ],
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-coverage-exclude=src/cli.js --test-coverage-lines=90 --test-coverage-functions=85 --test-coverage-branches=80",
+    "test:unit": "node --test",
+    "demo": "node bin/hass-refactor.js demo",
+    "demo:verify": "node scripts/verify-demo.mjs",
+    "security": "node scripts/security-scan.mjs",
+    "package": "node scripts/package-release.mjs",
+    "package:determinism": "node scripts/determinism-check.mjs",
+    "release:check": "node scripts/release-check.mjs"
+  },
+  "keywords": [
+    "home-assistant",
+    "home-automation",
+    "yaml",
+    "refactoring",
+    "entity-id",
+    "nodered",
+    "migration",
+    "sarif"
+  ],
+  "author": "KanadeK <121669563+KanadeK@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KanadeK/hass-refactor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KanadeK/hass-refactor/issues"
+  },
+  "homepage": "https://github.com/KanadeK/hass-refactor#readme"
+}

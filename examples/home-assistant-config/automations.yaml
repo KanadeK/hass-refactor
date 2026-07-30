@@ -1,0 +1,28 @@
+- id: lounge_lamp_on_when_cold
+  alias: Turn on the lounge lamp when the room is cold
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.lounge_temperature
+      below: 18
+  conditions:
+    - condition: state
+      entity_id: light.lounge_lamp
+      state: "off"
+  actions:
+    - action: light.turn_on
+      target:
+        entity_id: light.lounge_lamp
+
+- id: lounge_temperature_notice
+  alias: Announce a warm lounge
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.lounge_temperature
+      above: 26
+  actions:
+    - action: persistent_notification.create
+      data:
+        title: Lounge temperature
+        message: >-
+          The current value is
+          {{ states('sensor.lounge_temperature') }}.
