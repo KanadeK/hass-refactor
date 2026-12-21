@@ -7,7 +7,7 @@
 [![Release](https://img.shields.io/github/v/release/KanadeK/hass-refactor)](https://github.com/KanadeK/hass-refactor/releases)
 [![Node 20+](https://img.shields.io/badge/node-%3E%3D20-336633)](package.json)
 [![zero dependencies](https://img.shields.io/badge/runtime_dependencies-0-0b6b50)](package-lock.json)
-[![MIT](https://img.shields.io/badge/license-MIT-12251d)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Know exactly what breaks before renaming a Home Assistant entity.**
 
@@ -276,4 +276,4 @@ Issues and focused pull requests are welcome. Start with
 
 ## License
 
-[MIT](LICENSE) © 2026 KanadeK.
+[MITNC-1.0](LICENSE) © 2026 KanadeK.

@@ -46,7 +46,7 @@
     "sarif"
   ],
   "author": "KanadeK <121669563+KanadeK@users.noreply.github.com>",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/KanadeK/hass-refactor.git"
